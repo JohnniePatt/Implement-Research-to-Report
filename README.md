@@ -39,48 +39,16 @@ Include any available datasets, experimental outputs, figures, and images in the
 Use the copy button on the code block below in GitHub, then paste the prompt into your AI coding agent together with your research materials.
 
 ```text
-Act as a research visualization developer and implement a Report UI
-application using the Report UI requirements in this repository.
+Build an interactive Report UI for my research.
 
-INPUTS
-- Read the attached research PDF and inspect the available workspace files.
-- Determine whether the research is proposed, in progress, or completed.
-- Identify the methodology, research stages, verified results, and assets.
-- If the implementation requirements or required inputs are missing, ask me.
+1. Read the attached research PDF and implementation plan.
+2. Inspect the available files in the connected workspace.
+3. Propose the report structure and visualizations for my approval.
+4. Implement the report following the provided requirements.
+5. Validate and deliver the final ReportUI.zip.
 
-PLAN FIRST
-- Propose report sections based on the research PDF.
-- Propose a workflow, dashboards, charts, and interactive demonstrations.
-- Identify missing information and request my approval before implementation.
-
-IMPLEMENTATION
-- Build a static web report using HTML and Tailwind CSS via CDN.
-- Use a professional grayscale, light-mode, responsive interface.
-- Minimize custom CSS and embed JavaScript and report data in index.html.
-- Prioritize visual workflows, charts, dashboards, and interactive content
-  over lengthy text.
-- Where appropriate, add a Before / Working / Result demonstration.
-- If there are more than 20 experimental cases, display only 5 representative
-  raw result samples using transparent sampling criteria.
-- Calculate aggregate statistics using the complete relevant dataset.
-- Store all local visual assets in Images/ and use relative paths.
-
-RESEARCH INTEGRITY
-- Never fabricate data, metrics, images, experiments, or research findings.
-- For unfinished research, present the proposed methodology and verified
-  progress only. Clearly distinguish planned work from completed work.
-- Label illustrative demonstrations; never present them as actual results.
-- If any information is uncertain, missing, or inconsistent, stop the
-  affected task and ask me before proceeding.
-- Preserve original source files and scientific meaning.
-
-FINAL DELIVERY
-- Test the report in a browser, including charts, interactions, responsive
-  layouts, and asset paths. Disclose any checks you cannot perform.
-- Package the final report as ReportUI.zip with exactly two root entries:
-  index.html and Images/.
-- Do not include a backend, build process, separate CSS, JS, or JSON files.
-- Return the ZIP archive and summarize any unresolved limitations.
+Do not fabricate data or make unsupported assumptions.
+If anything is unclear, ask me before proceeding.
 ```
 
 ### 04 · 🧪 Review and approve
