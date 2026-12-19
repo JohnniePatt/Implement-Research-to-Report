@@ -21,6 +21,14 @@ A lightweight, AI-assisted framework for communicating research through the web.
 
 Turn your research into an interactive web report using your preferred AI coding agent.
 
+### 00 · 📥 Download the implementation plan
+
+Download [`implement_plan.md`](./implement_plan.md) from this repository.
+
+This file contains all the development requirements, design guidelines, and research integrity rules needed by your AI coding agent.
+
+You do not need to clone the entire repository. Simply download this file and keep it in your research workspace.
+
 ### 01 · 🤖 Open your AI coding agent
 
 Choose **Codex**, **Claude Code**, or **Antigravity**. Clone or download this repository, then open the project folder as your agent's workspace. Ensure the agent has access to the Report UI implementation requirements and your research files.
