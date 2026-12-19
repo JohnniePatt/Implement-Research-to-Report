@@ -1,6 +1,6 @@
 <div align="center">
 
-# Report UI
+# ◈ Report UI
 
 **From research papers to interactive visual reports.**
 
@@ -17,7 +17,85 @@ A lightweight, AI-assisted framework for communicating research through the web.
 
 ---
 
-## Overview
+## 🚀 Quick Start
+
+Turn your research into an interactive web report using your preferred AI coding agent.
+
+### 01 · 🤖 Open your AI coding agent
+
+Choose **Codex**, **Claude Code**, or **Antigravity**. Clone or download this repository, then open the project folder as your agent's workspace. Ensure the agent has access to the Report UI implementation requirements and your research files.
+
+### 02 · 📄 Prepare your research materials
+
+| Research status | Recommended input |
+| :--- | :--- |
+| 💡 Research in progress | Research idea, proposal, or methodology as a PDF. |
+| ✅ Completed research | Full research manuscript as a PDF. |
+
+Include any available datasets, experimental outputs, figures, and images in the workspace. Attach the relevant PDF to your agent's conversation, or provide its exact workspace path if attachments are not supported.
+
+### 03 · 📋 Copy the implementation prompt
+
+Use the copy button on the code block below in GitHub, then paste the prompt into your AI coding agent together with your research materials.
+
+```text
+Act as a research visualization developer and implement a Report UI
+application using the Report UI requirements in this repository.
+
+INPUTS
+- Read the attached research PDF and inspect the available workspace files.
+- Determine whether the research is proposed, in progress, or completed.
+- Identify the methodology, research stages, verified results, and assets.
+- If the implementation requirements or required inputs are missing, ask me.
+
+PLAN FIRST
+- Propose report sections based on the research PDF.
+- Propose a workflow, dashboards, charts, and interactive demonstrations.
+- Identify missing information and request my approval before implementation.
+
+IMPLEMENTATION
+- Build a static web report using HTML and Tailwind CSS via CDN.
+- Use a professional grayscale, light-mode, responsive interface.
+- Minimize custom CSS and embed JavaScript and report data in index.html.
+- Prioritize visual workflows, charts, dashboards, and interactive content
+  over lengthy text.
+- Where appropriate, add a Before / Working / Result demonstration.
+- If there are more than 20 experimental cases, display only 5 representative
+  raw result samples using transparent sampling criteria.
+- Calculate aggregate statistics using the complete relevant dataset.
+- Store all local visual assets in Images/ and use relative paths.
+
+RESEARCH INTEGRITY
+- Never fabricate data, metrics, images, experiments, or research findings.
+- For unfinished research, present the proposed methodology and verified
+  progress only. Clearly distinguish planned work from completed work.
+- Label illustrative demonstrations; never present them as actual results.
+- If any information is uncertain, missing, or inconsistent, stop the
+  affected task and ask me before proceeding.
+- Preserve original source files and scientific meaning.
+
+FINAL DELIVERY
+- Test the report in a browser, including charts, interactions, responsive
+  layouts, and asset paths. Disclose any checks you cannot perform.
+- Package the final report as ReportUI.zip with exactly two root entries:
+  index.html and Images/.
+- Do not include a backend, build process, separate CSS, JS, or JSON files.
+- Return the ZIP archive and summarize any unresolved limitations.
+```
+
+### 04 · 🧪 Review and approve
+
+Review the proposed report structure, workflow, visualizations, and data sources. Resolve any questions raised by the agent before approving implementation.
+
+### 05 · 📦 Open or deploy your report
+
+Extract `ReportUI.zip` and open `index.html` in your browser, or publish the extracted contents using GitHub Pages. An internet connection is required for CDN-hosted resources.
+
+> **No results yet? No problem.** Use Report UI to communicate your research idea and proposed methodology without inventing experimental findings.
+
+---
+
+## 🔎 Overview
 
 **Report UI** is a development framework for transforming traditional research papers and experimental outputs into lightweight, interactive web-based reports.
 
@@ -25,7 +103,7 @@ Rather than reproducing a paper as a long webpage, it emphasizes visual storytel
 
 Designed for researchers, academics, computational designers, and AI coding agents.
 
-## Design Philosophy
+## 🎨 Design Philosophy
 
 | Principle | Approach |
 | :--- | :--- |
@@ -36,7 +114,7 @@ Designed for researchers, academics, computational designers, and AI coding agen
 | Minimal | Grayscale interfaces powered by Tailwind CSS. |
 | Evidence Based | Use verified research data, never fabricated results. |
 
-## Core Capabilities
+## ⚡ Core Capabilities
 
 - **Research-to-Web** — Organize report sections around the source research paper.
 - **Workflow Visualization** — Illustrate research stages, inputs, processes, and outputs.
@@ -45,7 +123,7 @@ Designed for researchers, academics, computational designers, and AI coding agen
 - **Raw Result Explorer** — Display selected experimental cases with traceable identifiers.
 - **Portable Deployment** — Package the report as a minimal static website.
 
-## Development Workflow
+## 🔄 Development Workflow
 
 ```mermaid
 flowchart TD
@@ -59,7 +137,7 @@ flowchart TD
     G --> H[Static Report ZIP]
 ```
 
-## Technical Architecture
+## 🛠️ Technical Architecture
 
 | Layer | Technology |
 | :--- | :--- |
@@ -71,7 +149,7 @@ flowchart TD
 | Backend | Not required |
 | Build process | Not required |
 
-## Output Structure
+## 📁 Output Structure
 
 Every generated report follows a strict two-component structure:
 
@@ -86,17 +164,9 @@ All application logic and report data are embedded in `index.html`. Local visual
 
 No separate CSS, JavaScript, JSON, or dependency directories are required.
 
-## Getting Started
+> Report UI is a development specification, not a standalone PDF conversion engine.
 
-1. Provide an AI coding agent with the research paper (PDF), source datasets, and experimental outputs.
-2. Instruct the agent to follow the Report UI implementation requirements.
-3. Review and approve the proposed report structure, workflow, and visualizations.
-4. Generate and verify the static report.
-5. Extract `ReportUI.zip` and open `index.html` in a browser, or deploy the contents to GitHub Pages.
-
-An internet connection is required to load CDN-hosted dependencies. The framework is a development specification, not a standalone PDF conversion engine.
-
-## Sampling Policy
+## 📊 Sampling Policy
 
 | Total experimental cases | Raw result presentation |
 | :--- | :--- |
@@ -107,7 +177,7 @@ An internet connection is required to load CDN-hosted dependencies. The framewor
 
 Sampling criteria must be transparent, traceable, and free from cherry-picking.
 
-## Research Integrity
+## 🛡️ Research Integrity
 
 Scientific accuracy takes priority over visual completeness.
 
@@ -117,7 +187,7 @@ Scientific accuracy takes priority over visual completeness.
 - Clearly distinguish illustrative animations from actual experimental outputs.
 - Stop and request clarification whenever research information is incomplete, ambiguous, or inconsistent.
 
-## Definition of Done
+## ✅ Definition of Done
 
 - [ ] Report structure follows the original research paper.
 - [ ] Workflow accurately represents the research methodology.
