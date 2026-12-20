@@ -1,6 +1,6 @@
 <div align="center">
 
-# ◈ Report UI
+# ◈ Implement Research to Report UI
 
 **From research papers to interactive visual reports.**
 
